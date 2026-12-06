@@ -21,7 +21,6 @@
 	libreoffice-qt-fresh
 	hunspell
 	hunspellDicts.sv_SE
-	github-cli
     ];
 
     programs.oh-my-posh = {
@@ -38,6 +37,11 @@
 	    init.defaultBranch = "main";
         };
     };
+    programs.gh = {
+    	enable = true;
+	gitCredentialHelper.enable = true;
+    };
+    xdg.configFile."gh/config.yml".enable = false;
 
     programs.bash = {
         enable = true;

@@ -31,10 +31,12 @@
 
     programs.git = {
         enable = true;
-	userName = "HardoMX";
-	userEmail = "andreas@andreashard.tech";
 	settings = {
 	    init.defaultBranch = "main";
+	    user = {
+	        name = "HardoMX";
+		email = "andreas@andreashard.tech";
+	    };
         };
     };
     programs.gh = {

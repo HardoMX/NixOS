@@ -18,7 +18,7 @@
 	gimpPlugins.gmic
 	discord
 	darktable
-	libreoffice-qt-fresh
+	libreoffice-qt
 	hunspell
 	hunspellDicts.sv_SE
     ];

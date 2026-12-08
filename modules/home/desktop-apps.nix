@@ -4,7 +4,6 @@
     fonts.fontconfig.enable = true;
 
     home.packages = with pkgs; [
-        fastfetch
 	firefox-devedition
 	nerd-fonts.jetbrains-mono
 	obsidian

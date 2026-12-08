@@ -17,7 +17,7 @@
 
 	bashrcExtra = ''
 	    stty -ixon
-	    HISTSIZE= HITFILESIZE=
+	    HISTSIZE= HISTFILESIZE=
 	'';
 
 	shellAliases = {

@@ -6,6 +6,7 @@ imports =
         ../../modules/home/shell.nix
         ../../modules/home/git.nix
         ../../modules/home/desktop-apps.nix
+	../../modules/home/neovim.nix
     ];
 
     home.username = "hardo";
@@ -13,19 +14,6 @@ imports =
 
     home.sessionVariables = {
         # EDITOR = "nvim";
-    };
-
-
-    programs.neovim = {
-        enable = true;
-
-        viAlias = true;
-        vimAlias = true;
-        vimdiffAlias = true;
-
-	defaultEditor = true;
-
-        # extraConfig = lib.fileContents 
     };
 
     # Don't change unless you know why!

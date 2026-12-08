@@ -11,7 +11,7 @@
     { nixpkgs, home-manager, ... }:
     {
       nixosConfigurations = {
-        nixos = nixpkgs.lib.nixosSystem {
+        andreas-laptop = nixpkgs.lib.nixosSystem {
           modules = [
             ./hosts/laptop/configuration.nix
 

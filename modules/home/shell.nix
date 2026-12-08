@@ -1,0 +1,27 @@
+{ pkgs, ... }:
+
+{
+    home.packages = with pkgs; [
+        fastfetch
+    ];
+
+    programs.oh-my-posh = {
+        enable = true;
+	enableBashIntegration = true;
+	configFile = "https://raw.githubusercontent.com/HardoMX/Shells/refs/heads/main/oh-my-posh/theme.omp.json";
+    };
+
+    programs.bash = {
+        enable = true;
+	enableCompletion = true;
+
+	bashrcExtra = ''
+	    stty -ixon
+	    HISTSIZE= HITFILESIZE=
+	'';
+
+	shellAliases = {
+	    grep = "grep --color=auto";
+	};
+    };
+}

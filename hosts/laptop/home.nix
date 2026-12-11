@@ -7,6 +7,9 @@ imports =
         ../../modules/home/git.nix
         ../../modules/home/desktop-apps.nix
 	../../modules/home/neovim.nix
+	../../modules/home/languages/python.nix
+	../../modules/home/languages/lua.nix
+	../../modules/home/languages/nix.nix
     ];
 
     home.username = "hardo";

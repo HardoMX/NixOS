@@ -37,10 +37,28 @@
         "type": "github"
       }
     },
+    "nvim-config": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797023099,
+        "narHash": "sha256-Sr3kkIRZE23iA0b2vCBN87WPD5123M06o6SnwMG+8a8=",
+        "owner": "hardomx",
+        "repo": "nvim",
+        "rev": "7ecd073b8ba20847770869ec6b5e498979f65d6c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hardomx",
+        "ref": "1.12",
+        "repo": "nvim",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
         "home-manager": "home-manager",
-        "nixpkgs": "nixpkgs"
+        "nixpkgs": "nixpkgs",
+        "nvim-config": "nvim-config"
       }
     }
   },

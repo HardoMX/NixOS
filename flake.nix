@@ -9,6 +9,10 @@
             url = "github:Mic92/sops-nix";
             inputs.nixpkgs.follows = "nixpkgs";
         };
+        shell-config = {
+            url = "github:hardomx/shells/main";
+            flake = false;
+        };
         nvim-config = {
             url = "github:hardomx/nvim/1.12";
             flake = false;
@@ -21,6 +25,7 @@
             home-manager,
             sops-nix,
             nvim-config,
+            shell-config,
             ...
         }:
         {
@@ -35,7 +40,7 @@
                             home-manager.useUserPackages = true;
                             home-manager.users.hardo = ./hosts/laptop/home.nix;
 
-                            home-manager.extraSpecialArgs = { inherit nvim-config; };
+                            home-manager.extraSpecialArgs = { inherit nvim-config shell-config; };
                             # Optionally, use home-manager.extraSpecialArgs to pass
                             # arguments to home.nix
                         }

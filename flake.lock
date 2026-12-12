@@ -59,7 +59,25 @@
         "home-manager": "home-manager",
         "nixpkgs": "nixpkgs",
         "nvim-config": "nvim-config",
+        "shell-config": "shell-config",
         "sops-nix": "sops-nix"
+      }
+    },
+    "shell-config": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797097390,
+        "narHash": "sha256-R0KPpBOP0FFA9XRrUmkszhUMadD/3apT6L1HPdOoghg=",
+        "owner": "hardomx",
+        "repo": "shells",
+        "rev": "182a9fc4b429b0f035d3091841f6656d94c9eed5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hardomx",
+        "ref": "main",
+        "repo": "shells",
+        "type": "github"
       }
     },
     "sops-nix": {

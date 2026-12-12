@@ -9,6 +9,7 @@
         # Include the results of the hardware scan.
         ./hardware-configuration.nix
         ../../modules/nixos/common.nix
+        ../../modules/nixos/ssh-access.nix
         ../../modules/nixos/desktop.nix
         ../../modules/nixos/plasma.nix
         ../../modules/nixos/cosmic.nix
@@ -31,6 +32,16 @@
         variant = "";
     };
 
+    sops = {
+        age.keyFile = "/var/lib/sops-nix/key.txt";
+        secrets."laptop-ssh-key" = {
+            sopsFile = ./ssh-key.enc.json;
+            format = "binary";
+            owner = "hardo";
+            mode = "0400";
+        };
+    };
+
     # Configure console keymap
     console.keyMap = "sv-latin1";
 
@@ -47,6 +58,9 @@
         extraGroups = [
             "networkmanager"
             "wheel"
+        ];
+        openssh.authorizedKeys.keyFiles = [
+            ../../keys/ssh/andreas-laptop.pub
         ];
     };
 

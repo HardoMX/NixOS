@@ -5,6 +5,10 @@
         nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
         home-manager.url = "github:nix-community/home-manager/release-26.11";
         home-manager.inputs.nixpkgs.follows = "nixpkgs";
+        sops-nix = {
+            url = "github:Mic92/sops-nix";
+            inputs.nixpkgs.follows = "nixpkgs";
+        };
         nvim-config = {
             url = "github:hardomx/nvim/1.12";
             flake = false;
@@ -15,6 +19,7 @@
         {
             nixpkgs,
             home-manager,
+            sops-nix,
             nvim-config,
             ...
         }:
@@ -34,6 +39,8 @@
                             # Optionally, use home-manager.extraSpecialArgs to pass
                             # arguments to home.nix
                         }
+
+                        sops-nix.nixosModules.sops
                     ];
                 };
             };

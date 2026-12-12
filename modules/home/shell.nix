@@ -7,21 +7,23 @@
 
     programs.oh-my-posh = {
         enable = true;
-	enableBashIntegration = true;
-	configFile = "https://raw.githubusercontent.com/HardoMX/Shells/refs/heads/main/oh-my-posh/theme.omp.json";
+        enableBashIntegration = true;
+        configFile = "https://raw.githubusercontent.com/HardoMX/Shells/refs/heads/main/oh-my-posh/theme.omp.json";
     };
 
     programs.bash = {
         enable = true;
-	enableCompletion = true;
+        enableCompletion = true;
 
-	bashrcExtra = ''
-	    stty -ixon
-	    HISTSIZE= HISTFILESIZE=
-	'';
+        bashrcExtra = ''
+                    if [[ -t 0 ]]; then
+            	        stty -ixon
+                    fi
+            	    HISTSIZE= HISTFILESIZE=
+            	'';
 
-	shellAliases = {
-	    grep = "grep --color=auto";
-	};
+        shellAliases = {
+            grep = "grep --color=auto";
+        };
     };
 }

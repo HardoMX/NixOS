@@ -10,8 +10,9 @@
         ./hardware-configuration.nix
         ../../modules/nixos/common.nix
         ../../modules/nixos/ssh-access.nix
+        ./apartment-vpn.nix
         ../../modules/nixos/desktop.nix
-        ../../modules/nixos/plasma.nix
+        # ../../modules/nixos/plasma.nix
         ../../modules/nixos/cosmic.nix
     ];
 

@@ -45,6 +45,10 @@ Restore the laptop's age identity from password manager to `/var/lib/sops-nix/ke
 Rebuild NixOS. SOPS decrypts the SSH private key to `/run/secrets/laptop-ssh-key`.
 
 
+# VPN
+The laptop's VPN is configured in `hosts/laptop/apartment-vpn.nix`. SOPS decrypts `apartment-wg.enc.json`, and NetworkManager makes the profile available on demand. 
+
+
 # Repository layout
 - `flake.nix` defines the machines and their inputs.
 - `hosts/` contains host-specific configurations that import modules to set up pre-defined settings.

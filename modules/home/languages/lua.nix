@@ -3,6 +3,6 @@
 {
     home.packages = with pkgs; [
         lua
-	lua-language-server
+        lua-language-server
     ];
 }

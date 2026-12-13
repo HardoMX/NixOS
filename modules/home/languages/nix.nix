@@ -3,6 +3,6 @@
 {
     home.packages = with pkgs; [
         nixd
-	nixfmt
+        nixfmt
     ];
 }

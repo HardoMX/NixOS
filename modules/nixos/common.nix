@@ -1,9 +1,9 @@
-{ pkgs, ...}:
+{ pkgs, ... }:
 
 {
     nix.settings.experimental-features = [
         "nix-command"
-	"flakes"
+        "flakes"
     ];
 
     time.timeZone = "Europe/Stockholm";
@@ -24,8 +24,8 @@
 
     environment.systemPackages = with pkgs; [
         vim
-	wget
-	git
+        wget
+        git
     ];
 
     environment.variables.EDITOR = "vim";

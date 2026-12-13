@@ -45,6 +45,41 @@ Restore the laptop's age identity from password manager to `/var/lib/sops-nix/ke
 Rebuild NixOS. SOPS decrypts the SSH private key to `/run/secrets/laptop-ssh-key`.
 
 
+# Adding a new SOPS secret
+Keep the original unencrypted file outside of the repo. Run all commands from the repo root.
+
+1. Encrypt the file
+```bash
+nix-shell -p age sops
+recipient=$(sudo "$(command -v age-keygen)" -y /var/lib/sops-nix/key.txt)
+sops encrypt --age "$recipient" --input-type binary --output-type json "<path to original file>" > hosts/<host>/<filename>.enc.json
+```
+`recipient` is the public age key. Binary input preserves the entire file, including line breaks. The `.enc.json` file is the encrypted copy that goes into git.
+
+2. Declare the secret
+In `hos6s/<host>/configuration.nix`, or in a module imported by that host:
+```nix
+sops.secrets."<filename>" = {
+    sopsFile = "./<filename>.enc.json";
+    format = "binary";
+    mode = 0400;
+};
+```
+the `sopsFile` path is relative to the module containing the declaration. By default, root owns the decrypted file. `owner = "<user>";` if the user needs to read it, as with the SSH key.
+
+When a service needs the filename, use `config.sops.secrets."<filename>.oath`. This should resolve to `/run/secrets/<filename>`
+
+3. Activate and rebuild
+```bash
+git add <files you've changed, including the path to the encrypted file>
+sudo nixosrebuild switch --flake .
+sudo cmp <path to original file> /run/secrets/<filename>
+```
+`cmp` is successful if it prints nothing, which confirms that the deployed file matches the original byte for byte.
+
+The encrypted file is now safe to commit to git.
+
+
 # VPN
 The laptop's VPN is configured in `hosts/laptop/apartment-vpn.nix`. SOPS decrypts `apartment-wg.enc.json`, and NetworkManager makes the profile available on demand. 
 

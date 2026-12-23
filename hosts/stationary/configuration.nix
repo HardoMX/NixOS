@@ -1,0 +1,38 @@
+{ pkgs, ... }:
+
+{
+    imports = [
+        ../../modules/nixos/common.nix
+        ../../modules/nixos/ssh-access.nix
+        ../../modules/nixos/desktop.nix
+    ];
+
+    nixpkgs.hostPlatform = "x86_64-linux";
+
+    networking.hostName = "andreas-stationar";
+
+    services.xserver.xkb = {
+        layout = "se";
+        variant = "";
+    };
+
+    console.keyMap = "sv-latin1";
+
+    users.users.hardo = {
+        isNormalUser = true;
+        description = "Andreas Hård";
+        extraGroups = [
+            "networkmanager"
+            "wheel"
+        ];
+        openssh.authorizedKeys.keyFiles = [
+            ../../keys/ssh/andreas-laptop.pub
+        ];
+    };
+
+    programs.firefox.enable = true;
+
+    nixpkgs.config.allowUnfree = true;
+
+    system.stateVersion = "26.11";
+}

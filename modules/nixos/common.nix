@@ -26,6 +26,7 @@
         vim
         wget
         git
+        tree
     ];
 
     environment.variables.EDITOR = "vim";

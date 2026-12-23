@@ -8,6 +8,7 @@
         ../../modules/nixos/plasma.nix
         ../../modules/nixos/gaming.nix
         ../../modules/nixos/jovian.nix
+        ../../modules/nixos/ai.nix
     ];
 
     nixpkgs.hostPlatform = "x86_64-linux";
@@ -36,6 +37,8 @@
     programs.firefox.enable = true;
 
     nixpkgs.config.allowUnfree = true;
+
+    hardware.amdgpu.initrd.enable = true;
 
     system.stateVersion = "26.11";
 }

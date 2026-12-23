@@ -14,6 +14,7 @@
         ../../modules/nixos/desktop.nix
         # ../../modules/nixos/plasma.nix
         ../../modules/nixos/cosmic.nix
+        ../../modules/nixos/docker.nix
     ];
 
     # Bootloader.
@@ -59,6 +60,7 @@
         extraGroups = [
             "networkmanager"
             "wheel"
+            "docker"
         ];
         openssh.authorizedKeys.keyFiles = [
             ../../keys/ssh/andreas-laptop.pub

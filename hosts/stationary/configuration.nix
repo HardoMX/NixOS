@@ -5,6 +5,9 @@
         ../../modules/nixos/common.nix
         ../../modules/nixos/ssh-access.nix
         ../../modules/nixos/desktop.nix
+        ../../modules/nixos/plasma.nix
+        ../../modules/nixos/gaming.nix
+        ../../modules/nixos/jovian.nix
     ];
 
     nixpkgs.hostPlatform = "x86_64-linux";

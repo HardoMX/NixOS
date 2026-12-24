@@ -6,9 +6,17 @@
         ../../modules/home/git.nix
         ../../modules/home/desktop-apps.nix
         ../../modules/home/neovim.nix
+
+        # Languages
         ../../modules/home/languages/python.nix
         ../../modules/home/languages/lua.nix
         ../../modules/home/languages/nix.nix
+        ../../modules/home/languages/bash.nix
+        ../../modules/home/languages/go.nix
+        ../../modules/home/languages/web.nix
+        ../../modules/home/languages/yaml.nix
+        ../../modules/home/languages/markdown.nix
+        ../../modules/home/languages/docker.nix
     ];
 
     home.username = "hardo";

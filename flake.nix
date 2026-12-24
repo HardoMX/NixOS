@@ -14,7 +14,7 @@
 
         nixpkgs-unstable.url = "github:nixos/nixpkgs/nixos-unstable";
         home-manager-unstable = {
-            url = "github:nix-community/home-manager/release-26.11";
+            url = "github:nix-community/home-manager";
             inputs.nixpkgs.follows = "nixpkgs-unstable";
         };
         jovian = {

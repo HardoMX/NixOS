@@ -147,11 +147,11 @@
     "shell-config": {
       "flake": false,
       "locked": {
-        "lastModified": 1797097390,
-        "narHash": "sha256-R0KPpBOP0FFA9XRrUmkszhUMadD/3apT6L1HPdOoghg=",
+        "lastModified": 1798113419,
+        "narHash": "sha256-30K1kcVARTUZpcf77+LUYMCjqrcL9lz/ZZDEKSsLELI=",
         "owner": "hardomx",
         "repo": "shells",
-        "rev": "182a9fc4b429b0f035d3091841f6656d94c9eed5",
+        "rev": "2325f29e77a4e35b5940f513f580395ff3abded6",
         "type": "github"
       },
       "original": {

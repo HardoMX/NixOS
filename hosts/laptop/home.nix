@@ -7,6 +7,9 @@
         ../../modules/home/desktop-apps.nix
         ../../modules/home/neovim.nix
 
+        # Development
+        ../../modules/home/direnv.nix
+
         # Languages
         ../../modules/home/languages/python.nix
         ../../modules/home/languages/lua.nix

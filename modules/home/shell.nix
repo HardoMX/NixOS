@@ -22,4 +22,9 @@
             grep = "grep --color=auto";
         };
     };
+
+    programs.lsd = {
+        enable = true;
+        enableBashIntegration = true;
+    };
 }

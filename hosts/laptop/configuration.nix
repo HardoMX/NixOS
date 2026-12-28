@@ -15,6 +15,8 @@
         # ../../modules/nixos/plasma.nix
         ../../modules/nixos/cosmic.nix
         ../../modules/nixos/docker.nix
+        ../../modules/nixos/network-tools.nix
+        # ../../modules/nixos/network-troubleshooting.nix
     ];
 
     # Bootloader.

@@ -16,7 +16,6 @@
             "NetworkManager.service"
             "sops-install-secrets.service"
         ];
-        requires = [ "sops-install-secrets.service" ];
 
         path = [ pkgs.networkmanager ];
         restartTriggers = [ ./apartment-wg.enc.json ];
@@ -31,7 +30,7 @@
                 nmcli connection delete id apartment
             fi
 
-            nmcli connection import --temporary type wireguard file ${config.sops.secrets."apartent.conf".path}
+            nmcli connection import --temporary type wireguard file ${config.sops.secrets."apartment.conf".path}
 
             nmcli connection modify --temporary id apartment connection.autoconnect no
         '';

@@ -12,10 +12,12 @@
         ../../modules/nixos/docker.nix
         ../../modules/nixos/network-tools.nix
         # ../../modules/nixos/network-troubleshooting.nix
+        ../../modules/nixos/maintenance.nix
     ];
 
     boot.loader.systemd-boot.enable = true;
     boot.loader.efi.canTouchEfiVariables = true;
+    boot.loader.systemd-boot.configurationLimit = 10;
 
     networking.hostName = "andreas-laptop"; # Define your hostname.
 

@@ -7,19 +7,7 @@
         (python3Packages.python-lsp-server.overridePythonAttrs (old: {
             dependencies =
                 old.dependencies
-                ++ (
-                    with old.optional-dependencies;
-                    [
-                        # Formatting
-                    ]
-                    ++ autopep8
-
-                    # Linting
-                    ++ pycodestyle
-                    ++ pyflakes
-                    ++ pydocstyle
-                    ++ mccabe
-                );
+                ++ (with old.optional-dependencies; autopep8 ++ pycodestyle ++ pyflakes ++ pydocstyle ++ mccabe);
         }))
     ];
 }

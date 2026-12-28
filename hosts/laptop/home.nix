@@ -1,4 +1,4 @@
-{ config, pkgs, ... }:
+{ ... }:
 
 {
     imports = [
@@ -28,15 +28,11 @@
     programs.ssh = {
         enable = true;
 
-        settings."localhost andreas-laptop" = {
+        settings."andreas-stationar" = {
             IdentityFile = "/run/secrets/laptop-ssh-key";
             IdentitiesOnly = true;
             AddKeysToAgent = "yes";
         };
-    };
-
-    home.sessionVariables = {
-        # EDITOR = "nvim";
     };
 
     # Don't change unless you know why!

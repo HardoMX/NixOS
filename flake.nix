@@ -57,8 +57,6 @@
                             home-manager.users.hardo = ./hosts/laptop/home.nix;
 
                             home-manager.extraSpecialArgs = { inherit nvim-config shell-config; };
-                            # Optionally, use home-manager.extraSpecialArgs to pass
-                            # arguments to home.nix
                         }
 
                         sops-nix.nixosModules.sops

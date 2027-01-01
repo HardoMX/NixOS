@@ -1,12 +1,8 @@
 # Installation
 ## Initial installation
-Boot into the NixOS installation media and partition disks.
+Install NixOS using the graphical installer.
 
-Then generate the initial hardware configuration with:
-```bash
-sudo nixos-generate-config --root /mnt
-```
-Continue installing the system using the generated config.
+After rebooting into the installed system. clone the repo and follow the instructions for new host configuration.
 
 ## Existing host
 Clone and enter the repo:
@@ -31,7 +27,7 @@ reboot
 ### Configuration
 1. Create a directory under `hosts/`
 2. Create `configuration.nix` and, if needed, `home.nix`
-3. Add the generated `hardware-generation.nix`
+3. Add the generated `hardware-configuration.nix`
 4. Add required modules to `configuration.nix` and `home.nix`
 5. Configure hostname, users, storage, and bootloader
 6. Set the state versions for NixOS and Home-Manager

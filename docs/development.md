@@ -16,7 +16,7 @@ sudo nixos-rebuild test --flake .#<host> --override-input nvim-config path:<path
 ```
 
 ### Language servers
-Tools that need installation are managed in the language-specific NixOS modules, not using Mason in NeoVim.
+Tools that need installation are managed in the language-specific Home Manage modules, not using Mason in NeoVim.
 
 Configuration of tools is managed by NeoVim.
 
@@ -26,7 +26,7 @@ Bash is the primary shell. Its configuration lives at https://github.com/HardoMX
 Changes to the configuration is done the same as NeoVim. 
 
 ### Direnv
-Direnv is used to automatically enter virtual environments and set up project-specific shell settings and variables. Because bash is managed through an external repo, bash integration has been turned off in the direnv configuration, instead setting it up in the bashrc.
+Direnv is used to automatically enter virtual environments and set up project-specific shell settings and variables. Because bash is managed through an external repo, bash integration has been turned off in the direnv configuration, instead setting it up in the bashrc, and initialising it **after** Oh-My-Posh.
 
 ## Language tooling
 Language-specific packages are defined in `modules/home/languages/`.
@@ -38,7 +38,7 @@ Language-specific packages are defined in `modules/home/languages/`.
 | Lua | lua, lua-language-server |
 | Nix | nixd, nixfmt |
 | Python | python3, uv, python-lsp-server |
-| HTML | vscode-languageservers-extracted |
+| HTML | vscode-langservers-extracted |
 | CSS | css-variables-language-server |
 | YAML | yaml-language-server |
 | Markdown | marksman |

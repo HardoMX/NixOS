@@ -31,7 +31,7 @@ sudo "$(command -v age-keygen)" -y /var/lib/sops-nix/key.txt
 nix-shell -p age sops
 recipient=$(sudo "$(command -v age-keygen)" -y /var/lib/sops-nix/key.txt)
 
-sops encrypt --age $recipient --input-type binary --output-type json "<original file>" > hosts/<host>/<filename>.enc.json
+sops encrypt --age "$recipient" --input-type binary --output-type json "<original file>" > hosts/<host>/<filename>.enc.json
 ```
 Using binary input type preserves the full file byte for byte.
 
@@ -48,8 +48,8 @@ sops.secrets."<secret-name>" = {
 `sopsFile` is relative to the file containing the declaration. 
 
 If a secret needs to be accessed by a specific user and not just root:
-```bash
-owner = "<user>"
+```nix
+owner = "<user>";
 ```
 
 Reference the decrypted file from another NixOS config using:

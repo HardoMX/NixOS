@@ -10,7 +10,7 @@ sudo nixos-rebuild switch --flake .
 - [Architecture.md](/docs/architecture.md)
 - [Development.md](/docs/development.md)
 - [Installation.md](/docs/installation.md)
-- [Maintenance.md](/docs/maintenence.md)
+- [Maintenance.md](/docs/maintenance.md)
 - [Networking.md](/docs/networking.md)
 - [Recovery.md](/docs/recovery.md)
 - [Secrets.md](/docs/secrets.md)

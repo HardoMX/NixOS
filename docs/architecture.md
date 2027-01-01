@@ -11,7 +11,7 @@
 | Host | Architecture | Package set | System state | Primary use |
 | ---- | ------------ | ----------- | ------------ | ----------- |
 | `andreas-laptop` | x86_64-linux | Stable 26.11 | 25.11 | Primary development and administration. |
-| `andreas-stationar` | x86_64-linux | Unstable 26.11 | 26.11 | Gaming, entertainment, and AI inference. |
+| `andreas-stationar` | x86_64-linux | Unstable | 26.11 | Gaming, entertainment, and AI inference. |
 
 ## Flake inputs
 | Input | Branch | Use |
@@ -49,4 +49,4 @@ These repos are used to centralise larger configurations for distro-agnostic pro
 ## Special decisions
 - Stability is prioritised whenever possible.
 - Unstable channels are used for the gaming PC to support Jovian.
-- Vim is a global default editor, and hosts has system-specific overrides with NeoVim.
+- Vim is a global default editor, and hosts has user-specific overrides with NeoVim.

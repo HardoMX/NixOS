@@ -1,8 +1,6 @@
 # Installation
 ## Initial installation
-Install NixOS using the graphical installer.
-
-After rebooting into the installed system. clone the repo and follow the instructions for new host configuration.
+Install NixOS using the graphical installer. Then follow the corresponding section below.
 
 ## Existing host
 Clone and enter the repo:

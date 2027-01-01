@@ -2,15 +2,15 @@
 ## Updating a system
 Run all commands from the repository root.
 
-Update the flakes:
+Update the flake inputs:
 ```bash
 nix flake update
 ```
-You can also update individual flakes by adding their names after `update`, for example:
+You can also update individual flake inputs by adding their names after `update`, for example:
 ```bash
 nix flake update nixpkgs home-manager
 ```
-This would update Nixpkgs and Home Manager, but no other flakes.
+This would update Nixpkgs and Home Manager, but no other flake inputs.
 
 Build and inspect an update
 ```bash

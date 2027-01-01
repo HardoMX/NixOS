@@ -4,6 +4,7 @@
     imports = [
         ../../modules/nixos/common.nix
         ../../modules/nixos/ssh-access.nix
+        ../../modules/nixos/maintenance.nix
         ../../modules/nixos/desktop.nix
         ../../modules/nixos/plasma.nix
         ../../modules/nixos/gaming.nix
